@@ -8,8 +8,8 @@
 5. If your frames reach the server it will send ACK signal to client
 6. Stop the Program
 ## PROGRAM
-developed by : Shanmuga priya K
-register no: 212225040401
+developed by : Syed Najmuddin M R
+register no: 212225040456
 # server.py
 ```
 import socket
